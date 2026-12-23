@@ -1,24 +1,15 @@
 {
   "start_date": "2026-04-22",
   "initial_capital": 200000,
-  "capital": 20738.226647148324,
+  "capital": 20025.944334648324,
   "positions": {
-    "3045": {
-      "entry": 126.5,
-      "tp": 146.625,
-      "sl": 117.3,
-      "entry_date": "2026-11-23",
-      "shares": 231,
-      "day_count": 19,
-      "max_hold_days": 20
-    },
     "1216": {
       "entry": 78.0,
       "tp": 90.275,
       "sl": 72.22,
       "entry_date": "2026-11-30",
       "shares": 309,
-      "day_count": 14,
+      "day_count": 15,
       "max_hold_days": 20
     },
     "3661": {
@@ -27,7 +18,7 @@
       "sl": 2957.75,
       "entry_date": "2026-12-02",
       "shares": 5,
-      "day_count": 13,
+      "day_count": 14,
       "max_hold_days": 20
     },
     "3044": {
@@ -36,16 +27,7 @@
       "sl": 410.15,
       "entry_date": "2026-12-04",
       "shares": 26,
-      "day_count": 11,
-      "max_hold_days": 20
-    },
-    "6285": {
-      "entry": 210.0,
-      "tp": 291.2,
-      "sl": 167.475,
-      "entry_date": "2026-12-04",
-      "shares": 65,
-      "day_count": 11,
+      "day_count": 12,
       "max_hold_days": 20
     },
     "2412": {
@@ -54,7 +36,7 @@
       "sl": 154.825,
       "entry_date": "2026-12-16",
       "shares": 129,
-      "day_count": 4,
+      "day_count": 5,
       "max_hold_days": 20
     },
     "2395": {
@@ -63,6 +45,24 @@
       "sl": 713.92,
       "entry_date": "2026-12-22",
       "shares": 40,
+      "day_count": 1,
+      "max_hold_days": 20
+    },
+    "6285": {
+      "entry": 278.0,
+      "tp": 318.55,
+      "sl": 254.84,
+      "entry_date": "2026-12-23",
+      "shares": 87,
+      "day_count": 0,
+      "max_hold_days": 20
+    },
+    "1519": {
+      "entry": 623.0,
+      "tp": 711.85,
+      "sl": 569.48,
+      "entry_date": "2026-12-23",
+      "shares": 39,
       "day_count": 0,
       "max_hold_days": 20
     }
@@ -1243,6 +1243,30 @@
       "entry_date": "2026-12-12",
       "exit_date": "2026-12-22",
       "days_held": 6
+    },
+    {
+      "ticker": "3045",
+      "entry": 126.5,
+      "exit": 126.5,
+      "shares": 231,
+      "pnl": -229.0,
+      "pnl_pct": 0.0,
+      "reason": "TIME",
+      "entry_date": "2026-11-23",
+      "exit_date": "2026-12-23",
+      "days_held": 20
+    },
+    {
+      "ticker": "6285",
+      "entry": 210.0,
+      "exit": 291.2,
+      "shares": 65,
+      "pnl": 5142.0,
+      "pnl_pct": 38.67,
+      "reason": "TP",
+      "entry_date": "2026-12-04",
+      "exit_date": "2026-12-23",
+      "days_held": 12
     }
   ],
   "equity_curve": [
@@ -2428,6 +2452,13 @@
       "capital": 20738.0,
       "n_positions": 7,
       "n_closed_today": 1
+    },
+    {
+      "date": "2026-12-23",
+      "equity": 183064.0,
+      "capital": 20026.0,
+      "n_positions": 7,
+      "n_closed_today": 2
     }
   ],
   "daily_signals": [
@@ -4435,92 +4466,104 @@
         "3661",
         "3533"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "tickers": [
+        "3529O",
+        "6285",
+        "2395",
+        "1519",
+        "3661",
+        "3533",
+        "6446"
+      ]
     }
   ],
   "pending_orders": [
     {
       "ticker": "3529O",
-      "entry": 3815.0,
-      "tp": 4387.25,
-      "sl": 3509.8,
-      "reference_close": 3815.0,
+      "entry": 4025.0,
+      "tp": 4628.75,
+      "sl": 3703.0,
+      "reference_close": 4025.0,
       "atr": null,
       "gap_limit_atr": 1.5,
-      "execution_date": "2026-12-23",
+      "execution_date": "2026-12-24",
       "max_hold_days": 20,
-      "signal_date": "2026-12-22"
-    },
-    {
-      "ticker": "2395",
-      "entry": 853.0,
-      "tp": 980.95,
-      "sl": 784.76,
-      "reference_close": 853.0,
-      "atr": null,
-      "gap_limit_atr": 1.5,
-      "execution_date": "2026-12-23",
-      "max_hold_days": 20,
-      "signal_date": "2026-12-22"
+      "signal_date": "2026-12-23"
     },
     {
       "ticker": "6285",
-      "entry": 277.0,
-      "tp": 318.55,
-      "sl": 254.84,
-      "reference_close": 277.0,
+      "entry": 279.5,
+      "tp": 321.425,
+      "sl": 257.14,
+      "reference_close": 279.5,
       "atr": null,
       "gap_limit_atr": 1.5,
-      "execution_date": "2026-12-23",
+      "execution_date": "2026-12-24",
       "max_hold_days": 20,
-      "signal_date": "2026-12-22"
+      "signal_date": "2026-12-23"
+    },
+    {
+      "ticker": "2395",
+      "entry": 818.0,
+      "tp": 940.7,
+      "sl": 752.56,
+      "reference_close": 818.0,
+      "atr": null,
+      "gap_limit_atr": 1.5,
+      "execution_date": "2026-12-24",
+      "max_hold_days": 20,
+      "signal_date": "2026-12-23"
     },
     {
       "ticker": "1519",
-      "entry": 619.0,
-      "tp": 711.85,
-      "sl": 569.48,
-      "reference_close": 619.0,
+      "entry": 603.0,
+      "tp": 693.45,
+      "sl": 554.76,
+      "reference_close": 603.0,
       "atr": null,
       "gap_limit_atr": 1.5,
-      "execution_date": "2026-12-23",
+      "execution_date": "2026-12-24",
       "max_hold_days": 20,
-      "signal_date": "2026-12-22"
-    },
-    {
-      "ticker": "2345",
-      "entry": 1840.0,
-      "tp": 2116.0,
-      "sl": 1692.8,
-      "reference_close": 1840.0,
-      "atr": null,
-      "gap_limit_atr": 1.5,
-      "execution_date": "2026-12-23",
-      "max_hold_days": 20,
-      "signal_date": "2026-12-22"
+      "signal_date": "2026-12-23"
     },
     {
       "ticker": "3661",
-      "entry": 4695.0,
-      "tp": 5399.25,
-      "sl": 4319.4,
-      "reference_close": 4695.0,
+      "entry": 4665.0,
+      "tp": 5364.75,
+      "sl": 4291.8,
+      "reference_close": 4665.0,
       "atr": null,
       "gap_limit_atr": 1.5,
-      "execution_date": "2026-12-23",
+      "execution_date": "2026-12-24",
       "max_hold_days": 20,
-      "signal_date": "2026-12-22"
+      "signal_date": "2026-12-23"
     },
     {
       "ticker": "3533",
-      "entry": 1805.0,
-      "tp": 2075.75,
-      "sl": 1660.6,
-      "reference_close": 1805.0,
+      "entry": 1815.0,
+      "tp": 2087.25,
+      "sl": 1669.8,
+      "reference_close": 1815.0,
       "atr": null,
       "gap_limit_atr": 1.5,
-      "execution_date": "2026-12-23",
+      "execution_date": "2026-12-24",
       "max_hold_days": 20,
-      "signal_date": "2026-12-22"
+      "signal_date": "2026-12-23"
+    },
+    {
+      "ticker": "6446",
+      "entry": 1325.0,
+      "tp": 1523.75,
+      "sl": 1219.0,
+      "reference_close": 1325.0,
+      "atr": null,
+      "gap_limit_atr": 1.5,
+      "execution_date": "2026-12-24",
+      "max_hold_days": 20,
+      "signal_date": "2026-12-23"
     }
   ]
 }
